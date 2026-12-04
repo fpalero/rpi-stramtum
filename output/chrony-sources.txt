@@ -1,0 +1,16 @@
+/ .- Source state '*' = current best, '+' = combined, '-' = not combined,
+| /             'x' = may be in error, '~' = too variable, '?' = unusable.
+||                                                 .- xxxx [ yyyy ] +/- zzzz
+||      Reachability register (octal) -.           |  xxxx = adjusted offset,
+||      Log2(Polling interval) --.      |          |  yyyy = measured offset,
+||                                \     |          |  zzzz = estimated error.
+||                                 |    |           \
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+#? NMEA                          0   4   377    11   -377ms[ -377ms] +/-  100ms
+#* GPS                           0   4   377    13   -253ns[ -278ns] +/-  160ns
+^- ntp01.pingless.com            2  10   377  1168  +1979us[+1978us] +/-   18ms
+^- bond1-1201.fsn-lf-s02.pr>     2  10   377   22m  +1828us[+1827us] +/-   27ms
+^- hatkeininter.net              2  10   377   24m  +1422us[+1421us] +/-   55ms
+^- tick.infra.9rc.de             2  10   377   25m   +260us[ +258us] +/-   24ms
+

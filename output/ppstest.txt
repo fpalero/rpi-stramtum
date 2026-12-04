@@ -1,0 +1,14 @@
+trying PPS source "/dev/pps0"                                                                                             
+found PPS source "/dev/pps0"                                                                                              
+ok, found 1 source(s), now start fetching data...                                                                         
+source 0 - assert 1796360540.999999338, sequence: 42989 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360541.999999060, sequence: 42990 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360542.999998542, sequence: 42991 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360544.000002505, sequence: 42992 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360545.000001265, sequence: 42993 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360546.000000561, sequence: 42994 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360547.000001228, sequence: 42995 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360548.000000543, sequence: 42996 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360548.999999433, sequence: 42997 - clear  0.000000000, sequence: 0
+source 0 - assert 1796360550.000001988, sequence: 42998 - clear  0.000000000, sequence: 0
+
